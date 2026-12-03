@@ -1,0 +1,28 @@
+{
+  "kit": "violet",
+  "qlinkGroups": "columns",
+  "pages": [
+    { "name": "GLITCH",
+      "controls": [
+        { "param": "Drive", "widget": "knob" },
+        { "param": "Glitch", "widget": "knob" },
+        { "param": "Tone", "widget": "knob" },
+        "empty",
+
+        { "param": "Type", "widget": "switch" },
+        { "param": "Size", "widget": "knob", "overlay": "menu" },
+        { "param": "Mix", "widget": "fader" },
+        "empty",
+
+        { "param": "Bias", "widget": "knob" },
+        { "param": "Style", "widget": "knob", "overlay": "menu" },
+        { "param": "Volume", "widget": "fader" },
+        "empty",
+
+        { "param": "Low Cut", "widget": "knob" },
+        { "param": "Chaos", "widget": "knob" },
+        "empty",
+        "empty"
+      ] }
+  ]
+}

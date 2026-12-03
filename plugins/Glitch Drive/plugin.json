@@ -1,0 +1,28 @@
+{
+  "name": "Glitch Drive",
+  "manufacturer": "Dub Isotope",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "DsJc",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Glitch Drive",
+  "knobs": [
+    { "parameter": 1, "label": "Drive" },
+    { "parameter": 2, "label": "Glitch" },
+    { "parameter": 3, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 4, "label": "Size" },
+    { "parameter": 7, "label": "Style" },
+    { "parameter": 6, "label": "Type" }
+  ],
+  "file32": "VST/glitch-drive-arm32.so",
+  "file64": "VST/glitch-drive-arm64.so",
+  "description": "Distortion with a tempo-synced glitch engine: stutter, reverse, tape stop and gate.",
+  "author": "Dub Isotope",
+  "url": "",
+  "license": "MIT"
+}

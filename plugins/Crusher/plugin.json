@@ -1,0 +1,28 @@
+{
+  "name": "Crusher",
+  "manufacturer": "Dub Isotope",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "D1p2",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Crusher",
+  "knobs": [
+    { "parameter": 1, "label": "Crush" },
+    { "parameter": 2, "label": "Time" },
+    { "parameter": 3, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 4, "label": "Feedback" },
+    { "parameter": 5, "label": "Tone" },
+    { "parameter": 6, "label": "Decay" }
+  ],
+  "file32": "VST/crusher-arm32.so",
+  "file64": "VST/crusher-arm64.so",
+  "description": "Dub bitcrusher with a tape echo whose repeats decay a little more on every pass.",
+  "author": "Dub Isotope",
+  "url": "",
+  "license": "MIT"
+}

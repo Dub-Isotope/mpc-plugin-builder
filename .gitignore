@@ -5,9 +5,6 @@ dist/
 # Locally installed toolchain helpers (zig venv, host_sim binary, docker marker)
 .sdk-tools/
 
-# Users' own plugin projects live here; the SDK repo only tracks the placeholder
-plugins/*
-!plugins/.gitkeep
 
 # Python
 __pycache__/
